@@ -13,9 +13,9 @@ logging.basicConfig(
     format="%(asctime)s - %(levelname)s - %(message)s", level=logging.INFO
 )
 
-TELEGRAM_TOKEN = os.environ.get("TELEGRAM_TOKEN")
-GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
-TRIGGER_WORD = "ia"
+TELEGRAM_TOKEN = os.environ.get("9121269823:AAHEIHDyFPxZN5CtBN98OSntdqF01VeUmPg")
+GEMINI_API_KEY = os.environ.get("AQ.Ab8RN6LS17TpJ4Bsq4AtsTHwLHF2vs8tgBfJXGSF9SE_-EDkyg")
+TRIGGER_WORD = "coglione"
 
 if not TELEGRAM_TOKEN or not GEMINI_API_KEY:
   raise ValueError("Mancano TELEGRAM_TOKEN o GEMINI_API_KEY!")
